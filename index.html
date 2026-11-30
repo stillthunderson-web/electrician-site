@@ -373,6 +373,39 @@
     cursor: not-allowed;
   }
 
+  .doc-wrap {
+    margin: 0 0 40px;
+    text-align: center;
+  }
+
+  .doc-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 60px;
+    padding: 14px 24px;
+    background-color: var(--blue);
+    color: var(--btn-text);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: background-color 0.2s ease;
+  }
+
+  .doc-button:hover,
+  .doc-button:focus-visible {
+    background-color: var(--blue-dark);
+  }
+
+  .doc-button:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+  }
+
   .calc-result {
     display: flex;
     align-items: center;
@@ -476,6 +509,15 @@
       font-size: 22px;
     }
 
+    .doc-wrap {
+      margin-bottom: 48px;
+    }
+
+    .doc-button {
+      min-height: 64px;
+      font-size: 22px;
+    }
+
     .calc-checkbox {
       width: 28px;
       height: 28px;
@@ -517,6 +559,10 @@
         <p>Отчётность по электронным чекам.</p>
       </div>
     </section>
+
+    <p class="doc-wrap">
+      <a class="doc-button" href="Договор_электромонтаж.docx" target="_blank" rel="noopener">Образец договора</a>
+    </p>
 
     <section aria-labelledby="calc-title">
       <h2 id="calc-title">Рассчитать стоимость<span class="calc-title-line">первичного этапа</span></h2>

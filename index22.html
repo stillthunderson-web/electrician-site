@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Электрик в Волгограде — Дмитрий Козлов</title>
+<meta name="description" content="Электрика — от щита до розетки. Электрик Дмитрий Козлов, Волгоград: замена проводки, установка розеток, поиск неисправностей, подключение техники. Телефон +7 961 684-61-90.">
+<meta name="theme-color" content="#F3E9DA">
+<style>
+  :root {
+    --bg: #F3E9DA;
+    --surface: #FBF6EE;
+    --line: #E3D6C3;
+    --blue: #2E5D8A;
+    --blue-dark: #264E75;
+    --blue-soft: #E4EAF1;
+    --text: #2A2724;
+    --muted: #5C554C;
+    --btn-text: #FBF5EA;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    padding: 0 16px 40px;
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 32px 0 0;
+  }
+
+  header {
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: 30px;
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+  }
+
+  .hero-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 24px;
+    background-color: #FFFFFF;
+    border: 1px solid var(--line);
+  }
+
+  .performer {
+    margin: 0 0 28px;
+    font-size: 20px;
+    color: var(--muted);
+  }
+
+  .call-wrap {
+    margin: 0 0 44px;
+    text-align: center;
+  }
+
+  .call-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 420px;
+    min-height: 64px;
+    margin: 0 auto;
+    padding: 16px 28px;
+    background-color: var(--blue);
+    color: var(--btn-text);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-decoration: none;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(46, 93, 138, 0.22);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .call-button:hover,
+  .call-button:focus-visible {
+    background-color: var(--blue-dark);
+  }
+
+  .call-button:active {
+    transform: translateY(1px);
+  }
+
+  .call-button:focus-visible,
+  .contact:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+  }
+
+  section {
+    margin: 0 0 40px;
+    padding: 24px 20px;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+  }
+
+  h2 {
+    margin: 0 0 18px;
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .services li {
+    position: relative;
+    padding: 0 0 0 26px;
+    margin-bottom: 14px;
+    font-size: 19px;
+  }
+
+  .services li:last-child {
+    margin-bottom: 0;
+  }
+
+  .services li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--blue);
+    border-radius: 50%;
+  }
+
+  .about p {
+    margin: 0 0 14px;
+    font-size: 19px;
+  }
+
+  .about p:last-child {
+    margin-bottom: 0;
+  }
+
+  .contacts {
+    margin: 0;
+    padding: 0;
+    font-style: normal;
+    text-align: center;
+  }
+
+  .contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 56px;
+    margin: 0 auto 14px;
+    padding: 12px 20px;
+    background-color: var(--blue-soft);
+    color: var(--blue-dark);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .contact:last-child {
+    margin-bottom: 0;
+  }
+
+  .contact:hover,
+  .contact:focus-visible {
+    background-color: #D8E2ED;
+    border-color: var(--blue);
+  }
+
+  .contact--phone {
+    background-color: var(--blue);
+    border-color: var(--blue);
+    color: var(--btn-text);
+    font-size: 22px;
+  }
+
+  .contact--phone:hover,
+  .contact--phone:focus-visible {
+    background-color: var(--blue-dark);
+    border-color: var(--blue-dark);
+  }
+
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .gallery figure {
+    flex: 1 1 260px;
+    max-width: 340px;
+    margin: 0;
+  }
+
+  .gallery img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    background-color: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  .gallery figcaption {
+    margin-top: 10px;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  #calc-title {
+    text-align: center;
+  }
+
+  .calc-title-line {
+    display: block;
+  }
+
+  .calc-field {
+    margin-bottom: 20px;
+  }
+
+  .calc-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .calc-input {
+    display: block;
+    width: 100%;
+    min-height: 56px;
+    padding: 12px 16px;
+    background-color: #FFFFFF;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 19px;
+    line-height: 1.4;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  .calc-input:focus-visible {
+    border-color: var(--blue);
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+  }
+
+  .calc-group {
+    margin: 0 0 24px;
+    padding: 0;
+    border: 0;
+  }
+
+  .calc-group legend {
+    padding: 0;
+    margin-bottom: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .calc-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .calc-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 52px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+    cursor: pointer;
+  }
+
+  .calc-item:last-child {
+    border-bottom: 0;
+  }
+
+  .calc-item span {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .calc-checkbox {
+    flex: 0 0 auto;
+    width: 26px;
+    height: 26px;
+    margin: 0;
+    accent-color: var(--blue);
+    cursor: pointer;
+  }
+
+  .calc-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 60px;
+    padding: 14px 24px;
+    background-color: var(--blue);
+    color: var(--btn-text);
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    border: 0;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .calc-button:hover:not([disabled]),
+  .calc-button:focus-visible:not([disabled]) {
+    background-color: var(--blue-dark);
+  }
+
+  .calc-button:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+  }
+
+  .calc-button[disabled] {
+    background-color: #C7CFD7;
+    color: #FBF5EA;
+    cursor: not-allowed;
+  }
+
+  .calc-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    margin: 18px 0 0;
+    padding: 14px 16px;
+    background-color: #FFFFFF;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  footer {
+    margin: 8px 0 0;
+    text-align: center;
+    font-size: 18px;
+    color: var(--muted);
+  }
+
+  footer p {
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      padding: 0 24px 56px;
+      font-size: 19px;
+    }
+
+    .wrap {
+      max-width: 760px;
+      padding-top: 56px;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    .performer {
+      font-size: 22px;
+    }
+
+    .call-button {
+      min-height: 72px;
+      font-size: 26px;
+    }
+
+    section {
+      margin-bottom: 48px;
+      padding: 32px 36px;
+    }
+
+    h2 {
+      font-size: 28px;
+    }
+
+    .services li,
+    .about p {
+      font-size: 20px;
+    }
+
+    .contacts {
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .contact {
+      min-height: 60px;
+      font-size: 21px;
+    }
+
+    .contact--phone {
+      font-size: 24px;
+    }
+
+    .gallery {
+      gap: 24px;
+    }
+
+    .gallery figure {
+      flex: 1 1 300px;
+      max-width: 340px;
+    }
+
+    .calc-label,
+    .calc-group legend,
+    .calc-item span {
+      font-size: 19px;
+    }
+
+    .calc-input {
+      font-size: 20px;
+    }
+
+    .calc-button {
+      min-height: 64px;
+      font-size: 22px;
+    }
+
+    .calc-checkbox {
+      width: 28px;
+      height: 28px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="hero-image" src="images/1.jpg" width="562" height="467" decoding="async" fetchpriority="high" alt="">
+    <h1>Электрика — от щита до розетки</h1>
+    <p class="performer">Дмитрий Козлов, электрик в Волгограде</p>
+    <p class="call-wrap">
+      <a class="call-button" href="tel:+79616846190">Позвонить</a>
+    </p>
+  </header>
+
+  <main>
+
+    <section aria-labelledby="services-title">
+      <h2 id="services-title">Услуги</h2>
+      <ul class="services">
+        <li>Сборка щитов</li>
+        <li>Замена проводки</li>
+        <li>Установка розеток</li>
+        <li>Поиск неисправностей</li>
+        <li>Подключение техники</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">О себе</h2>
+      <div class="about">
+        <p>Высшее техническое образование.</p>
+        <p>Опыт сложных монтажей.</p>
+        <p>Работа по договору.</p>
+        <p>Отчётность по электронным чекам.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="calc-title">
+      <h2 id="calc-title">Рассчитать стоимость<span class="calc-title-line">первичного этапа</span></h2>
+
+      <form class="calculator" id="calc-form">
+        <div class="calc-field">
+          <label class="calc-label" for="calc-area">Площадь объекта, кв. м</label>
+          <input class="calc-input" id="calc-area" name="area" type="number" inputmode="numeric" min="0" step="1">
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label" for="calc-sockets">Количество розеток</label>
+          <input class="calc-input" id="calc-sockets" name="sockets" type="number" inputmode="numeric" min="0" step="1">
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label" for="calc-switches">Количество выключателей</label>
+          <input class="calc-input" id="calc-switches" name="switches" type="number" inputmode="numeric" min="0" step="1">
+        </div>
+
+        <fieldset class="calc-group">
+          <legend>Электрооборудование для подключения</legend>
+          <ul class="calc-list">
+            <li>
+              <label class="calc-item" for="calc-eq-fridge">
+                <span>Холодильник</span>
+                <input class="calc-checkbox" id="calc-eq-fridge" name="equipment" type="checkbox" value="fridge">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-washer">
+                <span>Стиральная машина</span>
+                <input class="calc-checkbox" id="calc-eq-washer" name="equipment" type="checkbox" value="washer">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-dryer">
+                <span>Сушильная машина</span>
+                <input class="calc-checkbox" id="calc-eq-dryer" name="equipment" type="checkbox" value="dryer">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-boiler">
+                <span>Бойлер</span>
+                <input class="calc-checkbox" id="calc-eq-boiler" name="equipment" type="checkbox" value="boiler">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-stove">
+                <span>Электроплита</span>
+                <input class="calc-checkbox" id="calc-eq-stove" name="equipment" type="checkbox" value="stove">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-dishwasher">
+                <span>Посудомоечная машина</span>
+                <input class="calc-checkbox" id="calc-eq-dishwasher" name="equipment" type="checkbox" value="dishwasher">
+              </label>
+            </li>
+            <li>
+              <label class="calc-item" for="calc-eq-router">
+                <span>Роутер</span>
+                <input class="calc-checkbox" id="calc-eq-router" name="equipment" type="checkbox" value="router">
+              </label>
+            </li>
+          </ul>
+        </fieldset>
+
+        <button class="calc-button" id="calc-submit" type="button" disabled>Рассчитать стоимость</button>
+
+        <p class="calc-result" id="calc-result" role="status" aria-live="polite">Итоговая стоимость появится здесь</p>
+      </form>
+    </section>
+
+    <section aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Контакты</h2>
+      <address class="contacts">
+        <a class="contact contact--phone" href="tel:+79616846190">+7 961 684-61-90</a>
+        <a class="contact" href="https://wa.me/79616846190" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="contact" href="https://t.me/kozlovdmb" target="_blank" rel="noopener">Telegram</a>
+        <a class="contact" href="https://vk.com/id851594899" target="_blank" rel="noopener">ВК</a>
+      </address>
+    </section>
+
+    <section aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Галерея</h2>
+      <div class="gallery">
+        <figure>
+          <img src="images/morda.jpg" width="384" height="512" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/2.jpg" width="480" height="640" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/3.jpg" width="640" height="480" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/4.jpg" width="306" height="408" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/5.jpg" width="640" height="480" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/6.jpg" width="432" height="576" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/8.jpg" width="480" height="640" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/9.jpg" width="432" height="576" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/10.jpg" width="640" height="481" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/13.jpg" width="480" height="640" loading="lazy" decoding="async" alt="">
+        </figure>
+        <figure>
+          <img src="images/14.jpg" width="480" height="640" loading="lazy" decoding="async" alt="">
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Волгоград и пригород. Позвоните — обсудим задачу и сроки.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  // ===== ЦЕНЫ: правьте значения прямо здесь =====
+  const PRICES = {
+    // Цена за кв.м (режим «только площадь»)
+    perM2: [
+      { min: 1,  max: 40,  price: 1500 },  // 1–40 кв.м
+      { min: 41, max: 50,  price: 1400 },  // 41–50 кв.м
+      { min: 51, max: 60,  price: 1300 },  // 51–60 кв.м
+      { min: 61, max: 70,  price: 1200 },  // 61–70 кв.м
+      { min: 71, max: Infinity, price: 1100 }  // 71+ кв.м
+    ],
+    socketPrice: 300,      // цена за 1 розетку (работа)
+    switchPrice: 300,      // цена за 1 выключатель (работа)
+    boxPrice: 500,         // цена за 1 коробку (работа)
+    cablePerMeter: 60,     // монтаж провода, руб/метр (работа)
+    strobePerMeter: 200,   // штробление, руб/метр (работа)
+    panelPrice: 12000      // щит, фиксированная сумма (работа)
+  };
+
+  const areaInput = document.getElementById('calc-area');
+  const socketInput = document.getElementById('calc-sockets');
+  const switchInput = document.getElementById('calc-switches');
+  const checkboxes = document.querySelectorAll('.calc-checkbox');
+  const button = document.getElementById('calc-submit');
+  const result = document.getElementById('calc-result');
+
+  // Разделитель тысяч без зависимости от локали: 40100 -> «40 100»
+  function formatNumber(value) {
+    return String(Math.round(value)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+
+  function toNumber(input) {
+    const value = parseFloat(input.value);
+    return isNaN(value) || value < 0 ? 0 : value;
+  }
+
+  function countChecked() {
+    return Array.prototype.filter.call(checkboxes, function (box) {
+      return box.checked;
+    }).length;
+  }
+
+  // Подбор цены за кв.м: берём строку с наибольшим min, не превышающим площадь
+  function pricePerM2(area) {
+    let price = PRICES.perM2[0].price;
+    for (let i = 0; i < PRICES.perM2.length; i++) {
+      if (area >= PRICES.perM2[i].min) price = PRICES.perM2[i].price;
+    }
+    return price;
+  }
+
+  // ===== Режим «по кв.м»: стоимость = площадь × цена за кв.м =====
+  function calculateByArea(area, lines) {
+    const rate = pricePerM2(area);
+    const sum = area * rate;
+    lines.push('Площадь × цена за кв.м: ' + formatNumber(area) + ' кв. м × ' + formatNumber(rate) + ' ₽ = ' + formatNumber(sum) + ' ₽');
+    return sum;
+  }
+
+  // ===== Режим «по наполнению» =====
+  function calculateByContent(area, sockets, switches, checkedCount, lines) {
+    // 1) Розетки: количество × цена за розетку
+    const socketsSum = sockets * PRICES.socketPrice;
+    lines.push('Розетки: ' + formatNumber(sockets) + ' × ' + formatNumber(PRICES.socketPrice) + ' ₽ = ' + formatNumber(socketsSum) + ' ₽');
+
+    // 2) Выключатели: количество × цена за выключатель
+    const switchesSum = switches * PRICES.switchPrice;
+    lines.push('Выключатели: ' + formatNumber(switches) + ' × ' + formatNumber(PRICES.switchPrice) + ' ₽ = ' + formatNumber(switchesSum) + ' ₽');
+
+    // 3) Коробки: (розетки − галочки − 5 + выключатели / 2); если меньше нуля — выключатели / 2; округление вверх
+    let boxes = sockets - checkedCount - 5 + switches / 2;
+    if (boxes < 0) boxes = switches / 2;
+    boxes = Math.ceil(boxes);
+    const boxesSum = boxes * PRICES.boxPrice;
+    lines.push('Коробки: ' + formatNumber(boxes) + ' × ' + formatNumber(PRICES.boxPrice) + ' ₽ = ' + formatNumber(boxesSum) + ' ₽');
+
+    // 4) Монтаж провода: 50 м на каждые 10 кв.м, округление вверх (1–10 → 50 м, 11–20 → 100 м, 71–80 → 400 м)
+    const cableMeters = 50 * Math.ceil(area / 10);
+    const cableSum = cableMeters * PRICES.cablePerMeter;
+    lines.push('Провод: ' + formatNumber(cableMeters) + ' м × ' + formatNumber(PRICES.cablePerMeter) + ' ₽ = ' + formatNumber(cableSum) + ' ₽');
+
+    // 5) Штробление: 1 м на каждую розетку, выключатель и единицу техники
+    const strobeMeters = 1 * (sockets + switches + checkedCount);
+    const strobeSum = strobeMeters * PRICES.strobePerMeter;
+    lines.push('Штробление: ' + formatNumber(strobeMeters) + ' м × ' + formatNumber(PRICES.strobePerMeter) + ' ₽ = ' + formatNumber(strobeSum) + ' ₽');
+
+    // 6) Щит: фиксированная сумма, добавляется всегда
+    lines.push('Щит: ' + formatNumber(PRICES.panelPrice) + ' ₽');
+
+    return socketsSum + switchesSum + boxesSum + cableSum + strobeSum + PRICES.panelPrice;
+  }
+
+  function calculate() {
+    const area = toNumber(areaInput);
+    const sockets = toNumber(socketInput);
+    const switches = toNumber(switchInput);
+    const checkedCount = countChecked();
+
+    // Если заполнена только площадь — режим «по кв.м», иначе «по наполнению»
+    const onlyArea = sockets === 0 && switches === 0 && checkedCount === 0;
+    const lines = [];
+    const rawTotal = onlyArea
+      ? calculateByArea(area, lines)
+      : calculateByContent(area, sockets, switches, checkedCount, lines);
+
+    // Округление итога до сотен
+    const total = Math.round(rawTotal / 100) * 100;
+    return { total: total, lines: lines };
+  }
+
+  function render(lines) {
+    result.textContent = '';
+    lines.forEach(function (line, index) {
+      if (index > 0) result.appendChild(document.createElement('br'));
+      result.appendChild(document.createTextNode(line));
+    });
+  }
+
+  // Кнопка активна ТОЛЬКО при заполненной площади (значение > 0)
+  function updateButtonState() {
+    button.disabled = !(toNumber(areaInput) > 0);
+  }
+
+  [areaInput, socketInput, switchInput].forEach(function (input) {
+    input.addEventListener('input', updateButtonState);
+    input.addEventListener('change', updateButtonState);
+  });
+
+  Array.prototype.forEach.call(checkboxes, function (box) {
+    box.addEventListener('change', updateButtonState);
+  });
+
+  button.addEventListener('click', function () {
+    const calculation = calculate();
+    render(['Итоговая стоимость: ' + formatNumber(calculation.total) + ' ₽', ''].concat(calculation.lines));
+  });
+
+  document.getElementById('calc-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+  });
+
+  updateButtonState();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Дмитрий Козлов — электрик в Волгограде",
+  "description": "Электрика — от щита до розетки: замена проводки, установка розеток, поиск неисправностей, подключение техники. Работа по договору, отчётность по электронным чекам.",
+  "telephone": "+79616846190",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Волгоград",
+    "addressRegion": "Волгоградская область",
+    "addressCountry": "RU"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Волгоград"
+  },
+  "sameAs": [
+    "https://wa.me/79616846190",
+    "https://t.me/kozlovdmb",
+    "https://vk.com/id851594899"
+  ]
+}
+</script>
+</body>
+</html>
