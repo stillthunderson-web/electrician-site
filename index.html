@@ -199,8 +199,8 @@
     margin-bottom: 0;
   }
 
-  .contact:hover,
-  .contact:focus-visible {
+  .contact:not(.contact--brand):hover,
+  .contact:not(.contact--brand):focus-visible {
     background-color: #D8E2ED;
     border-color: var(--blue);
   }
@@ -216,6 +216,25 @@
   .contact--phone:focus-visible {
     background-color: var(--blue-dark);
     border-color: var(--blue-dark);
+  }
+
+  .contact--brand {
+    color: #FFFFFF;
+  }
+
+  .contact--tg {
+    background-color: #2AABEE;
+    border-color: #2AABEE;
+  }
+
+  .contact--wa {
+    background-color: #25D366;
+    border-color: #25D366;
+  }
+
+  .contact--vk {
+    background-color: #0077FF;
+    border-color: #0077FF;
   }
 
   .gallery {
@@ -641,9 +660,9 @@
       <h2 id="contacts-title">Контакты</h2>
       <address class="contacts">
         <a class="contact contact--phone" href="tel:+79616846190">+7 961 684-61-90</a>
-        <a class="contact" href="https://wa.me/79616846190" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="contact" href="https://t.me/kozlovdmb" target="_blank" rel="noopener">Telegram</a>
-        <a class="contact" href="https://vk.com/id851594899" target="_blank" rel="noopener">ВК</a>
+        <a class="contact contact--brand contact--wa" href="https://wa.me/79616846190" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="contact contact--brand contact--tg" href="https://t.me/kozlovdmb" target="_blank" rel="noopener">Telegram</a>
+        <a class="contact contact--brand contact--vk" href="https://vk.com/id851594899" target="_blank" rel="noopener">ВК</a>
       </address>
     </section>
 
