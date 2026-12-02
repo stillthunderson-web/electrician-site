@@ -1,5 +1,5 @@
 git add . 
-git commit -m "правки фото2"
+git commit -m "цвет кнопок"
 git push
 
 
